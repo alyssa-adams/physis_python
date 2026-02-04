@@ -1,0 +1,43 @@
+mar.standard
+
+TYPE Labels 1
+label-f   10 0
+label-b   11 0
+
+TYPE Flow_control_operations 2
+if-less   20 0
+if-n-equ  21 0
+jump-f    22 0
+jump-b    23 0
+
+TYPE Single_Argument_Math 3
+shift-r   30 0
+shift-l   31 0
+inc       32 0
+dec       33 0
+
+TYPE Double_Argument_Math 4
+add      40 0
+sub      41 0
+nand     42 0
+swap     43 0
+
+TYPE Biological_Operations 5
+copy     50 0
+allocate 51 0
+divide   52 0
+
+TYPE IO_and_Sensory 6
+get      60 0
+put      61 0
+count-f  62 0
+count-b  63 0
+
+TYPE Transfer 7
+top2reg  70 0
+push     71 0
+pop      72 0
+zero     73 0
+
+TYPE Noops 9
+nop      90 0

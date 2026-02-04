@@ -1,0 +1,13 @@
+# Minimalistic self-replicator
+# VM: MarVM  INSTRUCTIONSET: mar.standard
+
+count-f		# calculates the size
+zero		# pushes zero into stack
+allocate	# allocate memory for the child
+label-b		# the beginning of the copy cycle
+copy
+inc
+if-n-equ
+jump-b
+divide		# cell division
+label-f
